@@ -1,46 +1,57 @@
-<p align="center">
-  <img src="banner.svg" alt="AI Will Take Our Jobs: so we put it to work making games" width="100%">
-</p>
+<div align="center">
 
-<h3 align="center">Humans had a good run. Now the robots make the games. 🤖🎮</h3>
+# 🤖 AI Will Take Our Jobs
 
-<p align="center">
-  One human. A lot of AI. Small, polished browser games, built in public, one commit at a time.
-</p>
+### …so we put it to work making games.
 
----
+`HTML5` &nbsp;·&nbsp; `Phaser` &nbsp;·&nbsp; `Three.js` &nbsp;·&nbsp; `CrazyGames` &nbsp;·&nbsp; `Made with AI`
+
+<br>
+
+*Humans had a good run. Now the robots make the games.*
+
+</div>
+
+<br>
 
 ## 🧪 What is this?
 
-An experiment with one question: **can a human and an AI build browser games that people actually want to play, and get paid for them?**
+An experiment with one simple question:
 
-The AI writes the code, plays the games, finds the bugs (and sometimes makes them). The human picks the ideas, says "make it prettier", and presses the big green merge button.
+> **Can one human and an AI build browser games that people actually want to play, and get paid for them?**
+
+The AI writes the code, plays the games, and fixes the bugs (it also makes a few).
+The human picks the ideas, says *"make it prettier"*, and presses the big green merge button.
+
+<br>
 
 ## 🎮 The games
 
 | | Game | Status |
-|---|---|---|
+|:---:|---|:---:|
 | ⛏️ | **Core Breaker**: drill deeper, smash crystals, upgrade everything | 🛠️ In the workshop |
-| ❌⭕ | **Growing Tic-Tac-Toe** *(name pending)*: starts at 2×2. Ends at 100×100. Good luck. | 🛠️ In the workshop |
+| ❌ | **Growing Tic-Tac-Toe** *(name pending)*: starts at 2×2, ends at 100×100 | 🛠️ In the workshop |
 | 🏰 | A cozy medieval village builder | 💭 On the whiteboard |
 | ☁️ | A platformer in ancient sky ruins | 💭 On the whiteboard |
 | 🧩 | A very satisfying sorting puzzle | 💭 On the whiteboard |
 | 🌉 | Bridges. Physics. Collapses. | 💭 On the whiteboard |
 
-Coming soon to **[CrazyGames](https://www.crazygames.com)**.
+<sub>Coming soon to <a href="https://www.crazygames.com">CrazyGames</a>.</sub>
 
-## 🛠️ How the robots build
+<br>
 
-`HTML5` · `Phaser` · `Three.js` · `CrazyGames SDK` · free art from generous artists · a lot of AI
+## 📈 Scoreboard
 
-## 📈 The scoreboard
-
-| Games shipped | Money earned | Bugs created by AI | Bugs fixed by AI |
+| Games shipped | Money earned | Bugs made by AI | Bugs fixed by AI |
 |:---:|:---:|:---:|:---:|
-| 0 | $0.00 | yes | also yes |
+| **0** | **$0.00** | yes | also yes |
 
-*The robots are working on it.*
+<sub><i>The robots are working on it.</i></sub>
+
+<br>
 
 ---
 
-<p align="center"><sub>No humans were replaced in the making of these games. Yet.</sub></p>
+<div align="center">
+<sub>No humans were replaced in the making of these games. Yet.</sub>
+</div>
