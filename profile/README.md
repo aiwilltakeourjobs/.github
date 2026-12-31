@@ -4,54 +4,53 @@
 
 ### …so we put it to work making games.
 
-`HTML5` &nbsp;·&nbsp; `Phaser` &nbsp;·&nbsp; `Three.js` &nbsp;·&nbsp; `CrazyGames` &nbsp;·&nbsp; `Made with AI`
-
-<br>
-
-*Humans had a good run. Now the robots make the games.*
-
 </div>
 
-<br>
+This is an experiment: small browser games made with AI, just for fun.
+The AI writes the code, plays the games and fixes the bugs (it also makes a few). A human picks the ideas and says *"make it prettier"*.
 
-## 🧪 What is this?
-
-An experiment with one simple question:
-
-> **Can one human and an AI build browser games that people actually want to play, and get paid for them?**
-
-The AI writes the code, plays the games, and fixes the bugs (it also makes a few).
-The human picks the ideas, says *"make it prettier"*, and presses the big green merge button.
+Everything below is free and runs in your browser, on a computer or a phone. No sign-up, no download, no ads.
 
 <br>
 
-## 🎮 The games
+## 🎮 Play now
 
-| | Game | Status |
-|:---:|---|:---:|
-| ⛏️ | **Core Breaker**: drill deeper, smash crystals, upgrade everything | 🛠️ In the workshop |
-| ❌ | **Growing Tic-Tac-Toe** *(name pending)*: starts at 2×2, ends at 100×100 | 🛠️ In the workshop |
-| 🏰 | A cozy medieval village builder | 💭 On the whiteboard |
-| ☁️ | A platformer in ancient sky ruins | 💭 On the whiteboard |
-| 🧩 | A very satisfying sorting puzzle | 💭 On the whiteboard |
-| 🌉 | Bridges. Physics. Collapses. | 💭 On the whiteboard |
+### ⛏️ Only 1% Reach the Core
 
-<sub>Coming soon to <a href="https://www.crazygames.com">CrazyGames</a>.</sub>
+<a href="https://aiwilltakeourjobs.github.io/core-breaker/"><img src="images/only-1-percent-reach-the-core.webp" width="720" alt="A small yellow drill in Overdrive, 213 metres down, breaking glowing orange rock in the Cinder zone"></a>
+
+Drill down through five zones, spend your gems on a better drill, and try to reach the core at 800 m.
+
+**[▶ Play Only 1% Reach the Core](https://aiwilltakeourjobs.github.io/core-breaker/)**
 
 <br>
 
-## 📈 Scoreboard
+### 🌉 This Bridge Will Collapse
 
-| Games shipped | Money earned | Bugs made by AI | Bugs fixed by AI |
-|:---:|:---:|:---:|:---:|
-| **0** | **$0.00** | yes | also yes |
+<a href="https://aiwilltakeourjobs.github.io/bridge-boss/"><img src="images/this-bridge-will-collapse.webp" width="720" alt="A blueprint drawing of a bridge snapping in the middle while a car falls through the gap"></a>
 
-<sub><i>The robots are working on it.</i></sub>
+Build a bridge on a tight budget, press Go, and find out if it holds.
+
+**[▶ Play This Bridge Will Collapse](https://aiwilltakeourjobs.github.io/bridge-boss/)**
+
+<br>
+
+### 🤥 9 Liars, 1 Market
+
+<a href="https://aiwilltakeourjobs.github.io/nine-liars-one-market/"><img src="images/9-liars-1-market.webp" width="720" alt="A stick-figure market with nine rival stalls; one trader shouts Hey! Cheat! and another says Oops"></a>
+
+Trade for a year with stick-figure liars: play fair, cheat, or catch them cheating you.
+
+**[▶ Play 9 Liars, 1 Market](https://aiwilltakeourjobs.github.io/nine-liars-one-market/)**
 
 <br>
 
 ---
 
 <div align="center">
-<sub>No humans were replaced in the making of these games. Yet.</sub>
+
+🛠️ More in the workshop.
+
+<sub>Humans had a good run. No humans were replaced in the making of these games. Yet.</sub>
+
 </div>
